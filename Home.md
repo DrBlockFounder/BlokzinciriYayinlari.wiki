@@ -1,7 +1,7 @@
 Welcome to the BlokzinciriYayinlari wiki!
 
 # Blokzinciri Yayınları
-Türkçe blokzinciri yayınlarımız
+# Türkçe blokzinciri yayınlarımız
 
 Yayınlar ve referans vermek için:
 
@@ -29,7 +29,7 @@ Enis Konacaklı, Enis Karaarslan, “Blokzincirinin Askeri Lojistik Takip Sistem
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 
-Diğerleri için:
+# Bütün yayınlar
 
 Bütün yayinlarima Google scholar sayfamdan 
 
